@@ -1,3 +1,7 @@
+1.0.1 2026-12-15
+  - Removed mismatched paper citation (10.1016/j.jneuroling.2024.101233) and unverified ethics claim not linked to Zenodo 18362006.
+  - Aligned citation metadata strictly to Chaochen Chen (2026), Zenodo 10.5281/zenodo.18362006.
+
 1.0.0 2026-12-15
   - Initial BIDS conversion of zenodo:18362006 v1
   - 13 participants, 15 recordings in BrainVision format

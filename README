@@ -2,13 +2,13 @@
 
 ## Source dataset
 
-Zenodo record: https://doi.org/10.5281/zenodo.18362006 (version 1, retrieved 2026-12-15)
+Zenodo record: https://doi.org/10.5281/zenodo.18362006 (version 1, published 2026-01-24, retrieved 2026-12-15)
 License: Creative Commons Attribution 4.0 (CC-BY-4.0)
-Author: Chaochen Chen
+Author: Chaochen Chen (Tongji University)
 
 This BIDS conversion covers all 13 participants and 15 recordings from the upstream Zenodo record.
-No upstream files were omitted. The 45 BrainVision source files (*.vhdr/*.eeg/*.vmrk) were renamed
-to BIDS naming conventions and placed in subject-level eeg/ folders.
+No upstream files were omitted. The 45 BrainVision source files (`*.vhdr`/`*.eeg`/`*.vmrk`) were renamed
+to BIDS naming conventions and placed in subject-level `eeg/` folders.
 
 ## Study description
 
@@ -16,19 +16,19 @@ This dataset investigates the N400 (semantic) and P600 (syntactic) event-related
 components elicited by violations in Chinese sentences.
 
 **Participants**: 13 healthy, right-handed native Chinese speakers (11 male, 2 female), aged 22-26 years.
-Subject 02 had hardware issues noted by the authors (see participants.tsv).
+Subject 02 (`sub-02`, upstream ID `250102`) had hardware issues noted by the author (see `participants.tsv`).
 
-**Task** (task-violation): Sentences were presented word-by-word (400 ms/word, 100 ms blank interval).
-Participants indicated grammaticality with a button press. Three conditions:
-- Condition 1: Correct sentences (S1 marker)
-- Condition 2: Semantic violations (S2 marker)
-- Condition 3: Syntactic violations (S4 marker)
-Response markers: S7 (correct), S8 (incorrect)
+**Task** (`task-violation`): Sentences were presented word-by-word (400 ms/word, 100 ms blank interval).
+Participants completed trials under three conditions (64 trials per condition):
+- Condition 1: Correct sentences (`S1` marker)
+- Condition 2: Semantic violations (`S2` marker)
+- Condition 3: Syntactic violations (`S4` marker)
+Response markers: `S7` (correct button press), `S8` (incorrect button press)
 
 **EEG system**: Brain Products actiCHamp Plus, actiCAP slim/snap 64-channel cap,
 international 10-20 system, 500 Hz, online reference FCz, ground AFz.
 
-**Data type**: Raw (unfiltered, unepoched); see paper for recommended preprocessing pipeline.
+**Data type**: Raw (unfiltered, unepoched); see the upstream Zenodo record description for the recommended preprocessing pipeline.
 
 ## Event labels
 
@@ -42,19 +42,9 @@ international 10-20 system, 500 Hz, online reference FCz, ground AFz.
 
 ## Ethics
 
-All experimental protocols were approved by the Capital Normal University Review Board
-(Date: November 2022; Reference number: CNU-20221105). This study was conducted in
-accordance with the ethical standards prescribed by the Ethics Committee of Chinese
-Psychological Society.
-
-No ethics statement was found in the upstream record for the specific uploaded version;
-the statement above is taken verbatim from the associated publication (DOI: 10.1016/j.jneuroling.2024.101233).
+No ethics committee or IRB approval statement is documented in the upstream Zenodo record (`10.5281/zenodo.18362006`), and no linked publication is listed for this release. Accordingly, `EthicsApprovals` is omitted rather than inferred from unrelated literature.
 
 ## Citation
 
-Chen, C. (2024). Chinese Semantic-Syntactic Violation ERP. Zenodo.
+Chen, C. (2026). Chinese Semantic-Syntactic Violation ERP (Version 1) [Data set]. Zenodo.
 https://doi.org/10.5281/zenodo.18362006
-
-If you use this dataset, also cite the associated publication:
-Chen, C. (2024). Journal of Neurolinguistics.
-https://doi.org/10.1016/j.jneuroling.2024.101233
