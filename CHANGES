@@ -1,0 +1,5 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion of zenodo:18362006 v1
+  - 13 participants, 15 recordings in BrainVision format
+  - Events.tsv derived from BrainVision .vmrk marker files
+  - Sub-02 noted with hardware issues per author recommendation
