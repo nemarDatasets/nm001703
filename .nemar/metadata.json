@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chaochen Chen": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18362006",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.jneuroling.2024.101233",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001703",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001703",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Chinese Semantic-Syntactic Violation ERP",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.25 GB (16 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG dataset of N400 and P600 event-related potentials elicited by semantic and syntactic violations in Chinese sentences. Thirteen healthy, right-handed native Chinese speakers read sentences word by word and judged their grammaticality with a button press. The recordings are raw 64-channel BrainVision files organised in BIDS.",
+  "methods_description": "Sentences were presented word-by-word (400 ms per word, 100 ms blank interval) in three conditions: correct, semantic violation, and syntactic violation. Participants indicated grammaticality with a button press. EEG was recorded with a Brain Products actiCHamp Plus amplifier and a 64-channel actiCAP slim/snap cap at 500 Hz, following the 10-20 system. The online reference was FCz and the ground was AFz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "P600"
+    },
+    {
+      "term": "semantic violation"
+    },
+    {
+      "term": "syntactic violation"
+    },
+    {
+      "term": "Chinese sentence processing"
+    }
+  ],
+  "source_hash": "1d12c3704d469c65eb53a732110adaf3fd0cbad46642a808b63e2c95f8e8f76e"
+}
