@@ -1,7 +1,7 @@
 {
   "Name": "Chinese Semantic-Syntactic Violation ERP",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [

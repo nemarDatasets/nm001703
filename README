@@ -40,6 +40,8 @@ international 10-20 system, 500 Hz, online reference FCz, ground AFz.
 | 7     | correct_button_press | Correct button press |
 | 8     | incorrect_button_press | Incorrect button press |
 
+Each recording has 63 BIDS channels (the 64-channel cap minus one electrode; sampling rate 500 Hz as deposited).
+
 ## Ethics
 
 No ethics committee or IRB approval statement is documented in the upstream Zenodo record (`10.5281/zenodo.18362006`), and no linked publication is listed for this release. Accordingly, `EthicsApprovals` is omitted rather than inferred from unrelated literature.
