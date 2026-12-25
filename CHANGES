@@ -2,7 +2,7 @@
   - Corrected the EEG ground: AFz is a recorded channel, and the ground was a separate electrode of unstated position.
   - Added stimulus code S3 (meaning not documented in the source) to the README event table.
   - Removed a response instruction not supported by the source; recorded the amplifier passband (DC to 140 Hz).
-  - README wording for sub-02 and per-participant condition counts revised; signal-quality report added.
+  - README wording for sub-02 and per-participant condition counts revised; quality-control report added.
 
 1.0.2	2026-12-23
   - Restored the official CC-BY-4.0 LICENSE text; stated the 63 channels per recording in the README; Version set to 1.0.2.

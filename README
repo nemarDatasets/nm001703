@@ -54,7 +54,8 @@ Each recording has 63 BIDS channels (FCz, the online reference, is not stored as
 
 ## Quality report
 
-`derivatives/neuralreport/` contains an automatically generated signal-quality report for these recordings.
+`derivatives/neuralreport/` contains an automatically generated quality-control report: file loading, metadata,
+timeline, missing-data and flat-line checks. It does not assess ERP effects.
 
 ## Ethics
 
