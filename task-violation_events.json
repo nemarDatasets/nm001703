@@ -4,13 +4,13 @@
     "Levels": {
       "correct_sentence_critical_word": "Onset of critical word in a correct sentence (trigger S1)",
       "semantic_violation_critical_word": "Onset of critical word with semantic violation (trigger S2)",
-      "stimulus_code_3_not_documented_upstream": "Trigger code S3; meaning not documented in the upstream record or associated paper",
+      "stimulus_code_3_not_documented_upstream": "Trigger code S3; its meaning is not documented in the upstream record",
       "syntactic_violation_critical_word": "Onset of critical word with syntactic violation (trigger S4)",
       "correct_button_press": "Participant pressed the correct response button (trigger S7)",
       "incorrect_button_press": "Participant pressed the incorrect response button (trigger S8)"
     }
   },
   "value": {
-    "Description": "Original numeric trigger code from the Brain Products actiCHamp Plus stimulus delivery system"
+    "Description": "Numeric trigger code from the BrainVision .vmrk marker files"
   }
 }

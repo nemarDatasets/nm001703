@@ -1,11 +1,17 @@
+1.0.3	2026-12-25
+  - Corrected the EEG ground: AFz is a recorded channel, and the ground was a separate electrode of unstated position.
+  - Added stimulus code S3 (meaning not documented in the source) to the README event table.
+  - Removed a response instruction not supported by the source; recorded the amplifier passband (DC to 140 Hz).
+  - README wording for sub-02 and per-participant condition counts revised; signal-quality report added.
+
 1.0.2	2026-12-23
   - Restored the official CC-BY-4.0 LICENSE text; stated the 63 channels per recording in the README; Version set to 1.0.2.
 
-1.0.1 2026-12-15
+1.0.1	2026-12-15
   - Removed mismatched paper citation (10.1016/j.jneuroling.2024.101233) and unverified ethics claim not linked to Zenodo 18362006.
   - Aligned citation metadata strictly to Chaochen Chen (2026), Zenodo 10.5281/zenodo.18362006.
 
-1.0.0 2026-12-15
+1.0.0	2026-12-15
   - Initial BIDS conversion of zenodo:18362006 v1
   - 13 participants, 15 recordings in BrainVision format
   - Events.tsv derived from BrainVision .vmrk marker files

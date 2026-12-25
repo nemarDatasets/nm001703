@@ -4,14 +4,18 @@
   "EEGChannelCount": 63,
   "PowerLineFrequency": 50,
   "EEGReference": "FCz (online reference)",
-  "EEGGround": "AFz",
+  "EEGGround": "Separate ground electrode (Gnd in the recording header); its scalp position is not stated in the source",
   "SoftwareFilters": "n/a",
-  "HardwareFilters": "n/a",
+  "HardwareFilters": {
+    "Amplifier": {
+      "LowCutoff": "DC",
+      "HighCutoffHz": 140
+    }
+  },
   "Manufacturer": "Brain Products",
   "ManufacturersModelName": "actiCHamp Plus",
   "CapManufacturer": "Brain Products",
   "CapManufacturersModelName": "actiCAP slim/snap 64-channel",
   "InstitutionName": "Tongji University",
-  "TaskDescription": "Participants read Chinese sentences word-by-word (400 ms per word, 100 ms blank interval) and pressed a button indicating grammaticality. Three conditions: (1) correct sentences, (2) semantic violations, (3) syntactic violations.",
-  "Instructions": "Press button to indicate whether the sentence is grammatically correct."
+  "TaskDescription": "Chinese sentences were presented word by word (400 ms per word, 100 ms blank interval) in three documented conditions: correct sentences, sentences with semantic violations, and sentences with local syntactic violations. Button-press responses were recorded; the source does not describe the response instruction."
 }

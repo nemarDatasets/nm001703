@@ -3,6 +3,9 @@
     "Description": "BIDS participant identifier"
   },
   "notes": {
-    "Description": "Quality notes from the data authors"
+    "Description": "Quality notes from the data authors",
+    "Levels": {
+      "hardware_issues_reported_by_authors": "The data author notes hardware issues for this participant and advises excluding the data prior to analysis"
+    }
   }
 }
