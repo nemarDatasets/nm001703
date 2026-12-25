@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Chinese Semantic-Syntactic Violation ERP",
-  "description": "EEG dataset of event-related potentials elicited by semantic and syntactic violations in Chinese sentences, targeting the N400 and P600 components. Thirteen healthy native Chinese speakers read sentences word by word under correct, semantic-violation, and syntactic-violation conditions. Raw, unfiltered BrainVision recordings (63 channels in the BIDS data, recorded with a 64-channel cap) are provided in BIDS format.",
-  "methods_description": "Sentences were presented word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition (correct, semantic violation, syntactic violation) and button-press responses. EEG was recorded with a Brain Products actiCHamp Plus system and a 64-channel actiCAP slim/snap cap (10-20 system; 63 channels in the BIDS data) at 500 Hz, with online reference FCz.",
+  "description": "Raw continuous EEG from 13 healthy, right-handed native Chinese speakers who read sentences presented word by word. Sentences were either correct, contained a semantic violation, or contained a syntactic violation. The dataset supports investigation of the N400 (semantic) and P600 (syntactic) event-related potential components. Recordings used a 64-channel actiCHamp Plus system sampled at 500 Hz.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp Plus amplifier and a 64-channel actiCAP slim/snap cap in the international 10-20 layout, at 500 Hz, with FCz as the online reference. Software filters were disabled and the amplifier passband was DC to 140 Hz. Sentences were shown word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition per participant for correct, semantic-violation and syntactic-violation sentences. Participants made button-press responses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,11 +68,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c1bcd565025d50dfa6a56583f4c5c1e4e1eaf1f0aee849c159ddd5caba45ab8e"
+  "source_hash": "9a59da4e9c38b7423d7a28a07e19049600cfabec3b7a59ed534da39242962ab3"
 }
