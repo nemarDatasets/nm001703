@@ -1,7 +1,7 @@
 {
   "Name": "Chinese Semantic-Syntactic Violation ERP",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -9,7 +9,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.18362006",
-    "https://doi.org/10.12677/csa.2026.165189"
+    "https://doi.org/10.12677/csa.2026.165189",
+    "https://pdf.hanspub.org/csa_1544118.pdf"
   ],
   "SourceDatasets": [
     {

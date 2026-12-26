@@ -166,12 +166,11 @@ Reference Channel Name = FCz
 Reference Phys. Chn.   = 64
 Good Level [kOhms]     = 10
 Bad Level [kOhms]      = 50
-MY-Button Workspace    = C:\Vision\Workfiles\MYButton
 
 Amplifier 
-actiCHamp (5001) SN: 13120248 
-Module 1  (5010) SN: 14040574 
-Module 2  (5010) SN: 13120494 
+actiCHamp (5001)
+Module 1  (5010)
+Module 2  (5010)
 Version: DLL_18.13.07.16, DRV_03.04.01.146, CTRL_04.11.04.28, FPGA_44.00.00.00, DSP_06.11.05.25 
 
 
@@ -181,7 +180,7 @@ Disabled
 
 
 Data/Gnd Electrodes Selected Impedance Measurement Range: 0 - 100 kOhm
-Impedance [kOhm] at 21:46:27 :
+Impedance [kOhm] :
 Fp1:          2
 Fp2:          8
 AF7:          3

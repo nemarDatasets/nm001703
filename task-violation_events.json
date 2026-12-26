@@ -12,5 +12,13 @@
   },
   "value": {
     "Description": "Numeric trigger code from the BrainVision .vmrk marker files"
+  },
+  "onset": {
+    "Description": "Time from the first EEG sample, computed as (BrainVision marker position minus one) divided by 500 Hz.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Zero denotes a trigger onset. The marker does not encode the duration of the stimulus or response.",
+    "Units": "s"
   }
 }

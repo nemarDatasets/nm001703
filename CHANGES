@@ -1,3 +1,10 @@
+1.0.5	2026-12-26
+  - Corrected all 6,592 event onsets by one sample (2 ms) using the one-based BrainVision marker positions.
+  - Removed impedance times, device serial numbers and workspace paths from the headers. EEG samples and marker files are unchanged.
+  - Removed an unverified recording institution from EEG metadata. Documented run labels and trigger timing.
+  - Linked the study description and ethics declaration in Chen et al. and clarified the scope of the participant counts for Zenodo 10.5281/zenodo.18362006.
+  - Refreshed the NeuralReport metadata and timeline checks.
+
 1.0.4	2026-12-26
   - Added the ethics approval and informed consent statement, quoted from the depositor's paper on this dataset (https://doi.org/10.12677/csa.2026.165189).
   - Cited that paper in the README and ReferencesAndLinks, and noted its participant count (12) against this release (13).
