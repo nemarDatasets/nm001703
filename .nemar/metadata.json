@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chinese Semantic-Syntactic Violation ERP",
-  "description": "Raw continuous 64-channel EEG from 13 healthy, right-handed native Chinese speakers reading sentences word by word. Sentences were correct, contained a semantic violation, or contained a syntactic violation, which allows study of the N400 and P600 event-related potential components. The data are organized in BIDS format and include marker files with condition and response events. Note: a related methods paper by the depositor (a MAML-based few-shot cross-subject ERP classification study) reports 12 participants for its self-collected dataset, whereas this release contains 13; that paper does not cite this record and is listed as a related reference rather than a data descriptor. The depositor reports hardware issues for sub-02 and advises excluding that participant before analysis.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp Plus amplifier and a 64-channel actiCAP slim/snap cap in the 10-20 system, at 500 Hz with an FCz online reference. Sentences were presented word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition per participant. Participants responded by button press.",
+  "description": "EEG dataset of N400 (semantic) and P600 (syntactic) event-related potentials elicited by violations in Chinese sentences. Thirteen healthy, right-handed native Chinese speakers read sentences presented word by word, with correct, semantically violated and syntactically violated conditions. Raw continuous 64-channel BrainVision recordings are provided in BIDS format.",
+  "methods_description": "Recordings used a Brain Products actiCHamp Plus amplifier with a 64-channel actiCAP slim/snap cap (10-20 system), sampled at 500 Hz with an FCz online reference. Sentences were presented word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition and button-press responses. Software filters were disabled and the amplifier passband was DC to 140 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b635793bd1208758c234923cefc2a16a27a8961c6ae24a8c7a09b3b0b1204de1"
+  "source_hash": "eba6b37dad15faf5c749a729798d7a4f6e931b927e675468fe5e458b9eee3e04"
 }
