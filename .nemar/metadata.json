@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chinese Semantic-Syntactic Violation ERP",
-  "description": "Raw continuous EEG from 13 healthy, right-handed native Chinese speakers who read sentences presented word by word. Sentences were either correct, contained a semantic violation, or contained a syntactic violation. The dataset supports investigation of the N400 (semantic) and P600 (syntactic) event-related potential components. Recordings used a 64-channel actiCHamp Plus system sampled at 500 Hz.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp Plus amplifier and a 64-channel actiCAP slim/snap cap in the international 10-20 layout, at 500 Hz, with FCz as the online reference. Software filters were disabled and the amplifier passband was DC to 140 Hz. Sentences were shown word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition per participant for correct, semantic-violation and syntactic-violation sentences. Participants made button-press responses.",
+  "description": "Raw continuous 64-channel EEG from 13 healthy, right-handed native Chinese speakers reading sentences word by word. Sentences were correct, contained a semantic violation, or contained a syntactic violation, which allows study of the N400 and P600 event-related potential components. The data are organized in BIDS format and include marker files with condition and response events. Note: a related methods paper by the depositor (a MAML-based few-shot cross-subject ERP classification study) reports 12 participants for its self-collected dataset, whereas this release contains 13; that paper does not cite this record and is listed as a related reference rather than a data descriptor. The depositor reports hardware issues for sub-02 and advises excluding that participant before analysis.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp Plus amplifier and a 64-channel actiCAP slim/snap cap in the 10-20 system, at 500 Hz with an FCz online reference. Sentences were presented word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition per participant. Participants responded by button press.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "syntactic violation"
     },
     {
-      "term": "Chinese sentence processing"
+      "term": "Chinese language"
     }
   ],
   "related_identifiers": [
@@ -56,6 +56,11 @@
       "identifier": "https://nemar.org/dataset/nm001703",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.12677/csa.2026.165189",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -76,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9a59da4e9c38b7423d7a28a07e19049600cfabec3b7a59ed534da39242962ab3"
+  "source_hash": "b635793bd1208758c234923cefc2a16a27a8961c6ae24a8c7a09b3b0b1204de1"
 }
