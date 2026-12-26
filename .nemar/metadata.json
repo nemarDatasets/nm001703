@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chinese Semantic-Syntactic Violation ERP",
-  "description": "EEG dataset of N400 (semantic) and P600 (syntactic) event-related potentials elicited by violations in Chinese sentences. Thirteen healthy, right-handed native Chinese speakers read sentences presented word by word, with correct, semantically violated and syntactically violated conditions. Raw continuous 64-channel BrainVision recordings are provided in BIDS format.",
-  "methods_description": "Recordings used a Brain Products actiCHamp Plus amplifier with a 64-channel actiCAP slim/snap cap (10-20 system), sampled at 500 Hz with an FCz online reference. Sentences were presented word by word (400 ms per word, 100 ms blank interval), with 64 trials per condition and button-press responses. Software filters were disabled and the amplifier passband was DC to 140 Hz.",
+  "description": "EEG dataset of event-related potentials elicited by semantic and syntactic violations in Chinese sentences, targeting the N400 and P600 components. Thirteen healthy native Chinese speakers read sentences presented word by word, with correct, semantically violated and syntactically violated conditions (64 trials each). Raw continuous 64-channel BrainVision recordings are provided in BIDS format.",
+  "methods_description": "Sentences were presented word by word (400 ms per word, 100 ms blank interval). EEG was recorded with a Brain Products actiCHamp Plus amplifier and a 64-channel actiCAP slim/snap cap in the 10-20 system. Sampling rate was 500 Hz, the online reference was FCz, software filters were disabled, and the amplifier passband was DC to 140 Hz. Participants gave button-press responses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "eba6b37dad15faf5c749a729798d7a4f6e931b927e675468fe5e458b9eee3e04"
+  "source_hash": "01dc851515b33d29d13203c296b514b5303c47017de333713dce0920f959e1d4"
 }
