@@ -59,9 +59,24 @@ timeline, missing-data and flat-line checks. It does not assess ERP effects.
 
 ## Ethics
 
-No ethics committee or IRB approval statement is documented in the upstream Zenodo record (`10.5281/zenodo.18362006`), and no linked publication is listed for this release. Accordingly, `EthicsApprovals` is omitted rather than inferred from unrelated literature.
+The depositor's paper on this dataset (Chen et al., 2026, https://doi.org/10.12677/csa.2026.165189) states, in its declaration section:
+
+> 本研究自采数据集的实验流程经上海养志康复医院伦理审查委员会批准(批准号：养志伦审字〔2023〕036 号)，所有受试者均签署知情同意书，研究遵循《赫尔辛基宣言》。
+
+English translation (ours): "The experimental procedure for the self-collected dataset in this study was approved by the
+Ethics Review Committee of Shanghai Yangzhi Rehabilitation Hospital (approval number: Yangzhi Lunshenzi [2023] No. 036);
+all participants signed informed consent forms, and the study followed the Declaration of Helsinki."
+
+How the paper relates to this release: it describes its self-collected dataset under the same title as the Zenodo record,
+"Chinese Semantic-Syntactic Violation ERP", with the same first author, amplifier, cap, sampling rate, markers, conditions and
+trial counts. The paper reports 12 participants (10 male, 2 female, aged 22-26 years); the Zenodo release contains 13
+(11 male, 2 female, aged 22-26 years). The paper does not explain the difference or cite the Zenodo record.
 
 ## Citation
 
 Chen, C. (2026). Chinese Semantic-Syntactic Violation ERP (Version 1) [Data set]. Zenodo.
 https://doi.org/10.5281/zenodo.18362006
+
+Associated paper (in Chinese):
+Chen, C., Ji, H., Bai, Z., & Li, J. (2026). MAML-Based Rapid Adaptation for Few-Shot Cross-Subject ERP Classification.
+Computer Science and Application, 16(5), 350-364. https://doi.org/10.12677/csa.2026.165189
